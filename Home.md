@@ -10,3 +10,10 @@
 * [Paragraphs](https://user-images.githubusercontent.com/89376041/184598334-9559dbd3-4d51-494f-a486-e9ec826b2459.PNG)
 
 [My Burndown chart](https://github.com/users/Jannalepaaa/projects/2/views/1)
+
+# Softwareudviklingsmodel
+
+* Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
+* En stor gaming firma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære.
+* Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design
+hvor brugerne bare selv må lære at bruge app’en gennem en serie af vejledninger. (f.eks. itsLearning applikation)
