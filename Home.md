@@ -23,5 +23,5 @@ hvor brugerne bare selv må lære at bruge app’en gennem en serie af vejlednin
 
 # Design af UI
 ### Use Case: [Link](https://imgur.com/a/ERe7JC1)
-### Wireframe : [Link](https://imgur.com/a/5rAhTDx)
+### Wireframe: [Link](https://imgur.com/a/5rAhTDx)
 ### Mockup: [Link](https://imgur.com/a/7mHpHnu)
