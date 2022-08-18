@@ -22,6 +22,6 @@ hvor brugerne bare selv må lære at bruge app’en gennem en serie af vejlednin
   * Vandfaldsmodel
 
 # Design af UI
-### Use Case: [Link](https://imgur.com/a/ERe7JC1)
+### Use Case: [Link](https://imgur.com/a/bfhEYfl)
 ### Wireframe: [Link](https://imgur.com/a/5rAhTDx)
 ### Mockup: [Link](https://imgur.com/a/7mHpHnu)
